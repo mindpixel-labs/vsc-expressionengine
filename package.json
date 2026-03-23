@@ -6,7 +6,7 @@
   "author": {
     "name": "Anthony Pinskey"
   },
-  "version": "3.0.0",
+  "version": "3.1.0",
   "license": "MIT",
   "engines": {
     "vscode": "^1.67.0"
@@ -46,6 +46,22 @@
           "type": "boolean",
           "default": true,
           "description": "Determines if auto-completion and IntelliSense suggestions will show"
+        },
+        "ee.format.wrapAttributes": {
+          "type": "string",
+          "enum": ["auto", "force", "force-expand-multiline", "preserve"],
+          "default": "auto",
+          "description": "Controls how EE tag attributes are wrapped. 'auto' wraps when tag has more than 1 attribute, 'force' always wraps, 'force-expand-multiline' wraps when multiple attributes exist, 'preserve' keeps original formatting."
+        },
+        "ee.format.insertSpaces": {
+          "type": "boolean",
+          "default": true,
+          "description": "Use spaces for indentation. When false, uses tabs. Set to use EE-specific indentation; otherwise uses editor Tab Size and Insert Spaces."
+        },
+        "ee.format.tabSize": {
+          "type": "number",
+          "default": 4,
+          "description": "Number of spaces per indent level when using spaces. Set to use EE-specific indentation; otherwise uses editor Tab Size."
         }
       }
     },

@@ -8,13 +8,14 @@ import CompletionProvider from './providers/CompletionProvider';
 import ModifierCompletionProvider from './providers/ModifierCompletionProvider';
 import ParametersProvider from './providers/ParameterProvider';
 import GlobalVariableProvider from './providers/GlobalVariableProvider';
+import EEFormatterProvider from './providers/EEFormatterProvider';
 
 /**
  * Activate
- * 
+ *
  * This method is called when your extension is activated
- * 
- * @param context 
+ *
+ * @param context
  */
 export function activate(context: vscode.ExtensionContext) {
   CompletionProvider.register(context);
@@ -23,6 +24,7 @@ export function activate(context: vscode.ExtensionContext) {
   GlobalVariableProvider.register(context);
   IndentRulesProvider.register(context);
   CommandsProvider.register(context);
+  EEFormatterProvider.register(context);
 }
 
 // this method is called when your extension is deactivated
